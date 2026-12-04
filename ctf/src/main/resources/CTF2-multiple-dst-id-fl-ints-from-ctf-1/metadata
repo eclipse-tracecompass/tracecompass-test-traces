@@ -1,0 +1,6 @@
+{"type": "preamble", "version": 2}
+{"packet-header-field-class": {"member-classes": [{"field-class": {"alignment": 8, "byte-order": "little-endian", "length": 8, "roles": ["data-stream-class-id"], "type": "fixed-length-unsigned-integer"}, "name": "stream_id"}, {"field-class": {"member-classes": [{"field-class": {"type": "null-terminated-string"}, "name": "aaa"}, {"field-class": {"alignment": 8, "byte-order": "little-endian", "length": 8, "roles": ["data-stream-class-id"], "type": "fixed-length-unsigned-integer"}, "name": "stream_id"}], "type": "structure"}, "name": "s"}], "type": "structure"}, "type": "trace-class"}
+{"id": 66, "type": "data-stream-class"}
+{"data-stream-class-id": 66, "name": "test42", "payload-field-class": {"member-classes": [{"field-class": {"type": "null-terminated-string"}, "name": "salut"}], "type": "structure"}, "type": "event-record-class"}
+{"id": 67, "type": "data-stream-class"}
+{"data-stream-class-id": 67, "name": "test43", "payload-field-class": {"member-classes": [{"field-class": {"alignment": 8, "byte-order": "little-endian", "length": 32, "type": "fixed-length-unsigned-integer"}, "name": "hi"}], "type": "structure"}, "type": "event-record-class"}

@@ -1,0 +1,3 @@
+{"type": "preamble", "version": 2}
+{"packet-header-field-class": {"member-classes": [{"field-class": {"element-field-class": {"type": "null-terminated-string"}, "length": 16, "type": "static-length-array"}, "name": "uuid"}], "type": "structure"}, "type": "trace-class"}
+{"type": "data-stream-class"}

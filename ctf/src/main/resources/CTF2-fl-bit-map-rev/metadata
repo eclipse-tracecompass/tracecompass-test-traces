@@ -1,0 +1,4 @@
+{"type": "preamble", "version": 2}
+{"type": "trace-class"}
+{"type": "data-stream-class"}
+{"name": "test", "payload-field-class": {"member-classes": [{"field-class": {"type": "fixed-length-bit-map", "length": 16, "byte-order": "big-endian", "bit-order": "first-to-last", "flags": {"meow": [[1, 3]], "mix": [[2, 7]], "salut": [[9, 10], [12, 12]]}}, "name": "bm"}], "type": "structure"}, "type": "event-record-class"}

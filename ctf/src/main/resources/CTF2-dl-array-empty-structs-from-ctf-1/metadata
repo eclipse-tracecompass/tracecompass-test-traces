@@ -1,0 +1,4 @@
+{"type": "preamble", "version": 2}
+{"type": "trace-class"}
+{"type": "data-stream-class"}
+{"name": "test", "payload-field-class": {"member-classes": [{"field-class": {"alignment": 8, "byte-order": "big-endian", "length": 8, "type": "fixed-length-unsigned-integer"}, "name": "len"}, {"field-class": {"element-field-class": {"type": "structure"}, "length-field-location": {"origin": "event-record-payload", "path": ["len"]}, "type": "dynamic-length-array"}, "name": "yes"}], "type": "structure"}, "type": "event-record-class"}

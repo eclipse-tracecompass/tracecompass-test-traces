@@ -1,0 +1,4 @@
+{"type": "preamble", "version": 2}
+{"type": "trace-class"}
+{"type": "data-stream-class"}
+{"name": "test", "payload-field-class": {"member-classes": [{"field-class": {"byte-order": "big-endian", "length": 3, "type": "fixed-length-unsigned-integer"}, "name": "pad"}, {"field-class": {"type": "null-terminated-string"}, "name": "salut"}], "type": "structure"}, "type": "event-record-class"}

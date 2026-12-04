@@ -1,0 +1,4 @@
+{"type": "preamble", "version": 2}
+{"type": "trace-class"}
+{"type": "data-stream-class"}
+{"name": "test", "payload-field-class": {"member-classes": [{"field-class": {"type": "static-length-blob", "length": 32}, "name": "blob"}, {"field-class": {"type": "fixed-length-unsigned-integer", "length": 4, "byte-order": "big-endian"}, "name": "alter alignment"}, {"field-class": {"type": "static-length-blob", "length": 7}, "name": "other blob"}, {"field-class": {"type": "fixed-length-unsigned-integer", "length": 4, "byte-order": "big-endian"}, "name": "alter alignment again"}, {"field-class": {"type": "static-length-blob", "media-type": "application/lol", "length": 0}, "name": "zero blob"}, {"field-class": {"type": "fixed-length-unsigned-integer", "length": 8, "byte-order": "big-endian"}, "name": "last int"}], "type": "structure"}, "type": "event-record-class"}

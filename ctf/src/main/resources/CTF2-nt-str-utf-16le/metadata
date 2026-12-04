@@ -1,0 +1,4 @@
+{"type": "preamble", "version": 2}
+{"type": "trace-class"}
+{"type": "data-stream-class"}
+{"type": "event-record-class", "name": "test", "payload-field-class": {"type": "structure", "member-classes": [{"name": "str", "field-class": {"type": "null-terminated-string", "encoding": "utf-16le"}}]}}

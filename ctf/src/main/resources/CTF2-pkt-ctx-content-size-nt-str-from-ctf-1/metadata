@@ -1,0 +1,3 @@
+{"type": "preamble", "version": 2}
+{"type": "trace-class"}
+{"packet-context-field-class": {"member-classes": [{"field-class": {"type": "null-terminated-string"}, "name": "content_size"}], "type": "structure"}, "type": "data-stream-class"}

@@ -1,0 +1,4 @@
+{"type": "preamble", "version": 2}
+{"type": "trace-class"}
+{"type": "data-stream-class"}
+{"name": "test", "payload-field-class": {"member-classes": [{"field-class": {"alignment": 8, "byte-order": "little-endian", "length": 64, "type": "fixed-length-signed-integer"}, "name": "u64le-norm"}, {"field-class": {"alignment": 8, "byte-order": "little-endian", "bit-order": "last-to-first", "length": 64, "type": "fixed-length-signed-integer"}, "name": "u64le-rev"}], "type": "structure"}, "type": "event-record-class"}

@@ -1,0 +1,13 @@
+{"type": "preamble", "version": 2}
+{"type": "field-class-alias", "name": "nt-str", "field-class": {"type": "null-terminated-string"}}
+{"type": "field-class-alias", "name": "pkt-header-fc", "field-class": {"type": "structure", "member-classes": [{"name": "magic", "field-class": {"type": "fixed-length-unsigned-integer", "length": 32, "byte-order": "little-endian", "roles": ["packet-magic-number"]}}]}}
+{"type": "trace-class", "packet-header-field-class": "pkt-header-fc"}
+{"type": "field-class-alias", "name": "pkt-ctx-fc", "field-class": {"type": "structure", "member-classes": [{"name": "seq", "field-class": {"type": "fixed-length-unsigned-integer", "length": 8, "byte-order": "little-endian", "roles": ["packet-sequence-number"]}}]}}
+{"type": "field-class-alias", "name": "er-header-fc", "field-class": {"type": "structure", "member-classes": [{"name": "the ID", "field-class": {"type": "fixed-length-unsigned-integer", "length": 8, "byte-order": "little-endian", "roles": ["event-record-class-id"]}}]}}
+{"type": "field-class-alias", "name": "u8", "field-class": {"type": "fixed-length-unsigned-integer", "length": 8, "byte-order": "little-endian"}}
+{"type": "field-class-alias", "name": "er-common-ctx-fc", "field-class": {"type": "structure", "member-classes": [{"name": "yo", "field-class": "u8"}]}}
+{"type": "data-stream-class", "packet-context-field-class": "pkt-ctx-fc", "event-record-header-field-class": "er-header-fc", "event-record-common-context-field-class": "er-common-ctx-fc"}
+{"type": "field-class-alias", "name": "er-spec-ctx-fc", "field-class": {"type": "structure", "member-classes": [{"name": "kilo", "field-class": "u8"}]}}
+{"type": "field-class-alias", "name": "u8u8", "field-class": "u8"}
+{"type": "field-class-alias", "name": "er-payload-fc", "field-class": {"type": "structure", "member-classes": [{"name": "zoom", "field-class": "nt-str"}, {"name": "mini", "field-class": {"type": "static-length-array", "length": 3, "element-field-class": "u8u8"}}]}}
+{"type": "event-record-class", "name": "test", "specific-context-field-class": "er-spec-ctx-fc", "payload-field-class": "er-payload-fc"}

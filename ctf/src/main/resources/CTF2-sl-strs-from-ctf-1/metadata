@@ -1,0 +1,4 @@
+{"type": "preamble", "version": 2}
+{"type": "trace-class"}
+{"type": "data-stream-class"}
+{"name": "test", "payload-field-class": {"member-classes": [{"field-class": {"length": 42, "type": "static-length-string"}, "name": "text1"}, {"field-class": {"length": 0, "type": "static-length-string"}, "name": "text2"}, {"field-class": {"length": 11, "type": "static-length-string"}, "name": "text3"}], "type": "structure"}, "type": "event-record-class"}

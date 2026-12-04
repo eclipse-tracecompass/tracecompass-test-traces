@@ -1,0 +1,3 @@
+{"type": "preamble", "version": 2, "uuid": [18, 37, 164, 76, 180, 57, 79, 3, 145, 43, 87, 125, 225, 29, 68, 211]}
+{"packet-header-field-class": {"member-classes": [{"field-class": {"alignment": 8, "byte-order": "big-endian", "length": 32, "roles": ["packet-magic-number"], "type": "fixed-length-unsigned-integer"}, "name": "magic"}, {"field-class": {"length": 16, "roles": ["metadata-stream-uuid"], "type": "static-length-blob"}, "name": "uuid"}, {"field-class": {"alignment": 8, "byte-order": "big-endian", "length": 8, "roles": ["data-stream-class-id"], "type": "fixed-length-unsigned-integer"}, "name": "stream_id"}], "type": "structure"}, "type": "trace-class", "name": "", "uid": "2560dd2a-c355-40d0-9819-7f51ec8e2333"}
+{"id": 255, "type": "data-stream-class"}

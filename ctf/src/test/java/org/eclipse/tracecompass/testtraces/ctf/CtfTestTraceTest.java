@@ -29,4 +29,14 @@ public class CtfTestTraceTest {
             assertNotNull(trace.getTraceURL());
         }
     }
+
+    /**
+     * Test that all configured CTF 2 traces are present.
+     */
+    @Test
+    public void testCtf2TracesExist() {
+        for (Ctf2TestTrace trace : Ctf2TestTrace.values()) {
+            assertNotNull(trace.getTraceURL());
+        }
+    }
 }
