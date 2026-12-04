@@ -54,7 +54,7 @@
       <plugin>
         <groupId>org.reficio</groupId>
         <artifactId>p2-maven-plugin</artifactId>
-        <version>1.3.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <id>generate-p2-repo</id>
@@ -74,7 +74,7 @@
       </plugin>
       <plugin>
         <artifactId>maven-antrun-plugin</artifactId>
-        <version>1.8</version>
+        <version>3.2.0</version>
         <executions>
           <execution>
             <id>deploy-p2-repo</id>
